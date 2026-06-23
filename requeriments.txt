@@ -4,3 +4,4 @@ pandas
 google-ads
 google-genai
 google-api-python-client
+# flir_product_sync.py usa solo stdlib + las dependencias de arriba (sin beautifulsoup4)
